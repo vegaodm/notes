@@ -361,9 +361,9 @@
         <h1>Notes &amp; Ideas Support</h1>
         <p class="lede">Help for managing notes, projects and folders, tags, Markdown Preview, Trash, and import and export features locally.</p>
         <div class="meta">
-          <span>App version: 1.5.5 (Build 1)</span>
+          <span>App version: 1.5.6 (Build 1)</span>
           <span>Minimum system: iOS 26.0</span>
-          <span>Page updated: November 27, 2026</span>
+          <span>Page updated: November 29, 2026</span>
         </div>
         <div class="quick-grid" aria-label="Quick help">
           <article class="quick-item">
@@ -445,6 +445,7 @@
           <ul class="checklist">
             <li>Enter a title and body for a new note, then save it with the checkmark at the top right of the editor. Editor changes are written to local data only after you save.</li>
             <li>The title and body share one card with no section heading, and the body uses a monospaced font for editing. A new, empty idea starts at about 18 lines; once the body has text it grows to fill the rest of the screen, and the Tags section moves to the bottom of the page.</li>
+            <li>If the app is closed while you are editing, the unsaved text is kept. Opening that note again puts the draft back and shows a line saying it was restored; saving or choosing Discard clears it. Nothing reaches the note itself until you save, as before.</li>
             <li>The row of formatting buttons above the body starts with a calendar and a clock. Tapping one inserts today's date or the current time at the caret, in the device's format, and the insert is undoable like typing. Headings, bold, italic, strikethrough, list, quote, divider, link, and code buttons follow them.</li>
             <li>Swiping a row left offers <code>Archive</code> and <code>Delete</code>. Archived ideas leave the Notes &amp; Ideas list, keep their content, and can be unarchived at any time.</li>
             <li>New tags in the tag picker are applied as draft state first and become persistent after the note is saved successfully.</li>
@@ -482,6 +483,7 @@
             <li>Matching notes are handled by note ID and update time; tags are merged by normalized name or ID, and folders by ID first, then by normalized name under the same parent.</li>
             <li>Imports are rejected when the file format or backup version is invalid. Files exported by an earlier app version use an older format version and are not accepted; import them before updating if you still need them.</li>
             <li>An import is also refused, with nothing changed, when the file is larger than 64 MB or when one of its folders would end up nested inside a folder it already contains.</li>
+            <li>A backup is written from what is saved. If an idea is open with unsaved changes, the app asks before exporting, because those changes cannot be in the file.</li>
           </ul>
           <h3>About, version, and privacy policy</h3>
           <p>The same list menu ends with <code>About</code>, which shows the app name together with the version and build number of the installed copy. It also opens the <a href="index.html">privacy policy</a> in your browser — the policy link used to sit directly in that menu.</p>
