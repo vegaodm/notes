@@ -361,7 +361,7 @@
         <h1>Notes &amp; Ideas Support</h1>
         <p class="lede">Help for managing notes, projects and folders, tags, Markdown Preview, Trash, and import and export features locally.</p>
         <div class="meta">
-          <span>App version: 1.5.6 (Build 1)</span>
+          <span>App version: 1.5.7 (Build 1)</span>
           <span>Minimum system: iOS 26.0</span>
           <span>Page updated: November 29, 2026</span>
         </div>
@@ -417,6 +417,7 @@
           <p>Use the top-right layout menu to switch the idea list between rows and tiles. The choice is remembered and applies to Notes &amp; Ideas, Project, folders, Archive, and Trash.</p>
           <ul class="checklist">
             <li>Rows keep the full-width layout with the title, excerpt, tags, and date on one line.</li>
+            <li>Press and hold any idea and choose <code>Select</code> to pick several at once. Tapping rows or tiles adds them to the selection, the toolbar offers <code>Select All</code> and <code>Done</code>, and a bar at the bottom moves, archives, deletes, restores, or deletes the picked ideas for good. Deleting asks first and tells you how many ideas it affects.</li>
             <li>Tiles show the title, a short excerpt, a tag, and the date. Tapping a tile selects it and draws an outline around it; a second tap on the same tile — a double tap — opens the idea in the editor. A single tap never opens anything, so a tap you did not mean does not take you out of the list.</li>
             <li>The number of tiles per row follows the width of the window rather than a fixed column count: two on an iPhone, and more — four or five — on an iPad or the unfolded display of a foldable. Tile width stays between 160 and 240 points, so tiles never stretch into a pair of oversized cards.</li>
             <li>On a foldable, the grid prefers an even number of columns when a fold divides the display, and opens a gap between the middle two so no tile sits on the fold itself.</li>
@@ -465,7 +466,8 @@
             <li>While in Project, tap <code>+</code> to create a new idea, or a new project/subfolder.</li>
             <li>Press and hold a project or folder to <code>Rename</code> it, <code>Move&hellip;</code> it, pin it, change its <code>Status</code>, or delete it. Status offers <code>Active</code>, <code>On Hold</code>, and <code>Done</code>.</li>
             <li>Press and hold a note and choose <code>Move to&hellip;</code> to move it to Notes &amp; Ideas, the Project root, or any folder in the tree.</li>
-            <li>Projects are ordered by pinned first, then Active, On Hold, Done, and finally most recently updated. Subfolders are ordered by pinned first, then name.</li>
+            <li>Projects are ordered by pinned first, then the order you set, then Active, On Hold, Done, and finally most recently updated. Subfolders follow pinned, your order, then name.</li>
+            <li>Press and hold a project or folder and use <code>Move Up</code> or <code>Move Down</code> to set that order. It is remembered across launches and travels with a backup. Folders you never move keep the automatic order, and a newly created one lands at the end of its group.</li>
             <li>A project or folder row shows its recursive note count, subfolder count, and last update. When a folder has notes in Trash, it also offers <code>View Trash</code>.</li>
             <li>Searching while in Project covers every folder and shows each result's folder path; folder names are matched too.</li>
             <li>Use <code>Status = Done</code> to retire a project without deleting it &mdash; Project status replaces folder-level archiving.</li>
@@ -481,7 +483,7 @@
             <li>A full backup contains notes, tags, Project folders, and metadata, including notes in Trash.</li>
             <li>Import is a merge and does not automatically delete local records that are missing from the backup.</li>
             <li>Matching notes are handled by note ID and update time; tags are merged by normalized name or ID, and folders by ID first, then by normalized name under the same parent.</li>
-            <li>Imports are rejected when the file format or backup version is invalid. Files exported by an earlier app version use an older format version and are not accepted; import them before updating if you still need them.</li>
+            <li>Backups written by earlier versions of the app are accepted: the app reads format versions 2 through 5 and fills in what an older file did not have. A file from a <em>newer</em> version than the installed app is refused, and so is a file that is not a backup at all — update the app to import it.</li>
             <li>An import is also refused, with nothing changed, when the file is larger than 64 MB or when one of its folders would end up nested inside a folder it already contains.</li>
             <li>A backup is written from what is saved. If an idea is open with unsaved changes, the app asks before exporting, because those changes cannot be in the file.</li>
           </ul>
@@ -577,7 +579,7 @@
           </details>
           <details>
             <summary>Why can I not import my old backup?</summary>
-            <p>This version uses a newer JSONL backup format. Files created by earlier app versions are rejected instead of being upgraded, so import them with the older app version first if you still need their contents.</p>
+            <p>Backups from earlier versions are accepted — the app upgrades them as it reads. A file is refused only when it comes from a <em>newer</em> version of the app than the one installed, or when it is damaged: update the app and try again. The very old single-note JSON files that earlier versions could export are a different format and are no longer read; import them with the version that wrote them.</p>
           </details>
         </section>
 
