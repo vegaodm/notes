@@ -361,9 +361,9 @@
         <h1>Notes &amp; Ideas Support</h1>
         <p class="lede">Help for managing notes, projects and folders, tags, Markdown Preview, Trash, and import and export features locally.</p>
         <div class="meta">
-          <span>App version: 1.5.8 (Build 1)</span>
+          <span>App version: 1.6.0 (Build 1)</span>
           <span>Minimum system: iOS 26.0</span>
-          <span>Page updated: November 30, 2026</span>
+          <span>Page updated: December 1, 2026</span>
         </div>
         <div class="quick-grid" aria-label="Quick help">
           <article class="quick-item">
@@ -417,8 +417,10 @@
           <p>Use the top-right layout menu to switch the idea list between rows and tiles. The choice is remembered and applies to Notes &amp; Ideas, Project, folders, Archive, and Trash.</p>
           <ul class="checklist">
             <li>Rows keep the full-width layout with the title, excerpt, tags, and date on one line.</li>
+            <li>The same menu that switches layouts also orders the list: <code>Last Edited</code>, <code>Date Created</code>, or <code>Title</code>. Pinned ideas stay on top; the order applies to everything below them, and the choice is remembered.</li>
             <li>Save an idea without opening the app: add <code>Notes &amp; Ideas</code> → <code>New Idea</code> to Shortcuts or ask Siri, press and hold the app icon on the Home Screen, or press Command-N with a hardware keyboard. Command-F focuses search and Command-S saves the open note.</li>
             <li>Press and hold any idea and choose <code>Share as Markdown</code> to send one note as text, or <code>Copy Markdown</code> to put it on the clipboard. This is one note as a document, not a backup.</li>
+            <li>To save something <em>into</em> the app, use the share sheet in Safari or any other app and choose <code>Notes &amp; Ideas</code>. A link or selected text becomes a note: the first line is the title, the rest the body. If the app is open the note appears straight away; if it was closed, it is there next time you open it.</li>
             <li>Press and hold any idea and choose <code>Select</code> to pick several at once. Tapping rows or tiles adds them to the selection, the toolbar offers <code>Select All</code> and <code>Done</code>, and a bar at the bottom moves, archives, deletes, restores, or deletes the picked ideas for good. Deleting asks first and tells you how many ideas it affects.</li>
             <li>Tiles show the title, a short excerpt, a tag, and the date. Tapping a tile selects it and draws an outline around it; a second tap on the same tile — a double tap — opens the idea in the editor. A single tap never opens anything, so a tap you did not mean does not take you out of the list.</li>
             <li>The number of tiles per row follows the width of the window rather than a fixed column count: two on an iPhone, and more — four or five — on an iPad or the unfolded display of a foldable. Tile width stays between 160 and 240 points, so tiles never stretch into a pair of oversized cards.</li>
@@ -427,6 +429,28 @@
             <li>In Project, tiles cover projects and subfolders too: each one shows the folder name, its <code>Active</code> / <code>On Hold</code> / <code>Done</code> status, how many notes and subfolders it holds, and when it was last updated. Tap one to open it.</li>
             <li>Switching back to rows puts projects, subfolders, and ideas back in the full-width list layout, with the same actions available from a press and hold.</li>
             <li>Swiping a row is not available on tiles, so press and hold a tile for <code>Move to&hellip;</code>, <code>Pin</code>, <code>Archive</code>, or <code>Delete</code>. Archive and Trash offer their own actions the same way.</li>
+          </ul>
+        </section>
+
+        <section class="card" id="search">
+          <h2>Finding a Note</h2>
+          <p>The search bar slides in when you scroll to the very bottom of the list and pause for about a second.</p>
+          <ul class="checklist">
+            <li>Search covers titles, bodies, tag names, and folder paths. Matched words are marked in each row, so you can see why something was found.</li>
+            <li>Inside a project, the search bar offers <code>All Notes</code> and <code>This Folder</code>. The first is the default and covers the whole tree; the second keeps the results to the folder you are looking at, including its subfolders' notes at that level.</li>
+            <li>Under the field, the number of results is shown — with a <code>+</code> when more are still loading.</li>
+            <li>Tap a tag in the filter row to narrow the list, or press and hold a tag to clear the filter, rename it, or delete it.</li>
+          </ul>
+        </section>
+
+        <section class="card" id="widgets">
+          <h2>Widgets and Control Center</h2>
+          <ul class="checklist">
+            <li><strong>Home Screen</strong> — a small or medium widget listing your most recently edited ideas.</li>
+            <li><strong>Lock Screen</strong> — an inline or rectangular widget showing the idea you pinned; when nothing is pinned it shows how many ideas are active.</li>
+            <li>Tapping a row in the medium widget opens that note. The small and Lock Screen widgets open the first, or the pinned, note.</li>
+            <li><strong>Control Center</strong> — add the <code>New Idea</code> control to open a blank idea without finding the app first.</li>
+            <li>The widgets read the library and never write to it. They refresh about every fifteen minutes, so a note added a moment ago can take a little while to appear there.</li>
           </ul>
         </section>
 
@@ -493,6 +517,11 @@
           <p>The same list menu ends with <code>About</code>, which shows the app name together with the version and build number of the installed copy. It also opens the <a href="index.html">privacy policy</a> in your browser — the policy link used to sit directly in that menu.</p>
         </section>
 
+        <section class="card" id="library">
+          <h2>Where Your Notes Live</h2>
+          <p>The library is a single local database. Since 1.5.9 it sits in the app's shared container so the share sheet can add notes to it; updating from an earlier version copies the database there once, and the earlier files are kept rather than moved, so nothing is lost if anything goes wrong. No part of it leaves the device unless you export it yourself.</p>
+        </section>
+
         <section class="card" id="recovery">
           <h2>If the App Can’t Open Your Notes</h2>
           <p>In rare cases the app cannot open its notes database, usually after an interrupted upgrade or when the device ran out of storage. It then shows a <strong>Couldn’t Open Your Notes</strong> screen instead of starting. <strong>Nothing has been deleted.</strong> The screen lists the database files, any copy taken before an upgrade, and offers:</p>
@@ -514,7 +543,8 @@
 
         <section class="card" id="languages">
           <h2>Languages</h2>
-          <p>The interface is available in English, French and German, and follows the system language. The App Store listing is written in English and Simplified Chinese; that is separate from the interface language.</p>
+          <p>The interface is available in English, French and German, and follows the system language. That includes the messages shown when something fails. The App Store listing is written in English and Simplified Chinese; that is separate from the interface language.</p>
+          <p>When the app is not active, the app switcher shows a plain cover instead of your notes.</p>
         </section>
 
         <section class="card" id="ios-26">
