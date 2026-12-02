@@ -361,9 +361,9 @@
         <h1>Notes &amp; Ideas Support</h1>
         <p class="lede">Help for managing notes, projects and folders, tags, Markdown Preview, Trash, and import and export features locally.</p>
         <div class="meta">
-          <span>App version: 1.6.0 (Build 1)</span>
+          <span>App version: 1.7.0 (Build 1)</span>
           <span>Minimum system: iOS 26.0</span>
-          <span>Page updated: December 1, 2026</span>
+          <span>Page updated: December 2, 2026</span>
         </div>
         <div class="quick-grid" aria-label="Quick help">
           <article class="quick-item">
@@ -440,6 +440,18 @@
             <li>Inside a project, the search bar offers <code>All Notes</code> and <code>This Folder</code>. The first is the default and covers the whole tree; the second keeps the results to the folder you are looking at, including its subfolders' notes at that level.</li>
             <li>Under the field, the number of results is shown — with a <code>+</code> when more are still loading.</li>
             <li>Tap a tag in the filter row to narrow the list, or press and hold a tag to clear the filter, rename it, or delete it.</li>
+          </ul>
+        </section>
+
+        <section class="card" id="markdown">
+          <h2>Markdown Files</h2>
+          <ul class="checklist">
+            <li><strong>Export</strong> — <code>Export as Markdown</code> in the Data menu writes the whole library into <code>Exports/NotesAndIdeas-…</code>, laid out as <code>Notes &amp; Ideas/</code> and <code>Project/&lt;folder&gt;/&lt;subfolder&gt;/</code>. Each file starts with front matter carrying its title and creation date.</li>
+            <li>Archive and Trash are not included: this is a copy for reading and editing elsewhere, not a backup. Use <code>Export Data</code> for a backup that carries everything.</li>
+            <li><strong>Import</strong> — <code>Import Markdown Folder</code> reads a folder of <code>.md</code> files. The file name becomes the title; a file called <code>Untitled</code> takes the title from its first heading instead.</li>
+            <li>You are asked whether the folders in that directory should become projects and subfolders, or whether every note should go into Notes &amp; Ideas.</li>
+            <li>A note whose title already exists in the same folder is skipped, so importing the same folder twice does not duplicate the library.</li>
+            <li>Files are read as UTF-8, a leading <code>---</code> front-matter block is ignored, and up to 2000 files can be imported at once.</li>
           </ul>
         </section>
 
@@ -520,6 +532,7 @@
         <section class="card" id="library">
           <h2>Where Your Notes Live</h2>
           <p>The library is a single local database. Since 1.5.9 it sits in the app's shared container so the share sheet can add notes to it; updating from an earlier version copies the database there once, and the earlier files are kept rather than moved, so nothing is lost if anything goes wrong. No part of it leaves the device unless you export it yourself.</p>
+          <p>Once a week the app also writes a full backup by itself and keeps the newest four. They are in <code>Notes &amp; Ideas/Backups</code> in the Files app, so you can copy one to another drive or another device. They use the same JSONL format that <code>Import Data</code> reads.</p>
         </section>
 
         <section class="card" id="recovery">
