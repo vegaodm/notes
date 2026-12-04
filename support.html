@@ -361,9 +361,9 @@
         <h1>Notes &amp; Ideas Support</h1>
         <p class="lede">Help for managing notes, projects and folders, tags, Markdown Preview, Trash, and import and export features locally.</p>
         <div class="meta">
-          <span>App version: 1.8.0 (Build 1)</span>
+          <span>App version: 1.9.0 (Build 1)</span>
           <span>Minimum system: iOS 26.0</span>
-          <span>Page updated: December 3, 2026</span>
+          <span>Page updated: December 4, 2026</span>
         </div>
         <div class="quick-grid" aria-label="Quick help">
           <article class="quick-item">
@@ -487,7 +487,10 @@
             <li>If the app is closed while you are editing, the unsaved text is kept. Opening that note again puts the draft back and shows a line saying it was restored; saving or choosing Discard clears it. Nothing reaches the note itself until you save, as before.</li>
             <li>Tap the box of a task item to tick it off. Only the brackets respond; tapping the rest of the row still places the cursor, and a box inside a code block is left alone.</li>
             <li>A task item is a bullet list item whose text begins with a checkbox, with a space between the bullet and the brackets: <code>- [ ] Buy milk</code> or <code>- [x] Buy milk</code>. <code>-[ ]</code> and <code>-[]</code> are plain text — the syntax highlighter does not mark them as a list either, so tapping there does nothing, by design. The same holds for <code>[ ]</code> that is not at the start of a list item.</li>
-            <li>Press <code>Command-F</code> to find text in the note you are editing, and <code>Command-G</code> or <code>Shift-Command-G</code> to step between matches. The bar at the bottom shows which match you are on. The note list keeps <code>Command-F</code> for searching the whole library.</li>
+            <li>Press <code>Command-F</code> to find text in the note you are editing, and <code>Command-G</code> or <code>Shift-Command-G</code> to step between matches. Every match is tinted, and the bar at the bottom shows which one you are on. The note list keeps <code>Command-F</code> for searching the whole library.</li>
+            <li>Undo and redo sit above the body, next to a counter that reads <code>characters · words</code>. Words are counted by the system's segmentation, so a Chinese sentence counts as several words rather than one.</li>
+            <li>With a hardware keyboard, <code>Tab</code> indents a list item by one level and <code>Shift-Tab</code> takes it back. On any other line both keys keep their usual behaviour, and the nesting is written as two spaces, which is what the preview reads.</li>
+            <li>While the keyboard is down, a bar at the bottom of the editor steps to the previous or next idea in the order the list is showing. It asks about unsaved changes before it moves, and it hides while you are typing. Which end of the list you are at depends on the sort order, and the position is only shown once the whole list is loaded.</li>
             <li>Pressing Return at the end of a list item starts the next one: bullets keep their marker, numbered lists count up, quotes continue, and an empty item ends the list.</li>
             <li>The row of formatting buttons above the body starts with a calendar and a clock. Tapping one inserts today's date or the current time at the caret, in the device's format, and the insert is undoable like typing. Headings, bold, italic, strikethrough, list, quote, divider, link, and code buttons follow them.</li>
             <li>Swiping a row left offers <code>Archive</code> and <code>Delete</code>. Archived ideas leave the Notes &amp; Ideas list, keep their content, and can be unarchived at any time.</li>
