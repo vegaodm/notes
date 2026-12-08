@@ -361,9 +361,9 @@
         <h1>Notes &amp; Ideas Support</h1>
         <p class="lede">Help for managing notes, projects and folders, tags, Markdown Preview, Trash, and import and export features locally.</p>
         <div class="meta">
-          <span>App version: 1.9.2 (Build 2)</span>
+          <span>App version: 1.9.3 (Build 3)</span>
           <span>Minimum system: iOS 26.0</span>
-          <span>Page updated: December 7, 2026</span>
+          <span>Page updated: December 8, 2026</span>
         </div>
         <div class="quick-grid" aria-label="Quick help">
           <article class="quick-item">
@@ -372,7 +372,7 @@
           </article>
           <article class="quick-item">
             <strong>Search and tags</strong>
-            <p>Scroll to the very bottom of the list and pause for about one second to bring up the floating search bar. Tap a tag to filter, or press and hold a tag to clear the filter, rename it, or delete it. Each tag keeps a stable color in the list, in the filter row, and in the editor.</p>
+            <p>Scroll to the very bottom of the list and pause for about one second to bring up the floating search bar. Use <code>All Spaces</code> to search Notes &amp; Ideas and Project together. Tap a tag to filter, or press and hold a tag to clear the filter, rename it, or delete it. Each tag keeps a stable color in the list, in the filter row, and in the editor.</p>
           </article>
           <article class="quick-item">
             <strong>Note list</strong>
@@ -436,7 +436,7 @@
           <h2>Finding a Note</h2>
           <p>The search bar slides in when you scroll to the very bottom of the list and pause for about a second.</p>
           <ul class="checklist">
-            <li>Search covers titles, bodies, tag names, and folder paths. Matched words are marked in each row, so you can see why something was found.</li>
+            <li>Search covers titles, bodies, tag names, and folder paths. The <code>All Spaces</code> button widens a search to Notes &amp; Ideas and Project together; matched words are marked in each row, so you can see why something was found.</li>
             <li>Inside a project, the search bar offers <code>All Notes</code> and <code>This Folder</code>. The first is the default and covers the whole tree; the second keeps the results to the folder you are looking at, including its subfolders' notes at that level.</li>
             <li>Under the field, the number of results is shown — with a <code>+</code> when more are still loading.</li>
             <li>Tap a tag in the filter row to narrow the list, or press and hold a tag to clear the filter, rename it, or delete it.</li>
@@ -452,17 +452,6 @@
             <li>You are asked whether the folders in that directory should become projects and subfolders, or whether every note should go into Notes &amp; Ideas.</li>
             <li>A note whose title already exists in the same folder is skipped, so importing the same folder twice does not duplicate the library.</li>
             <li>Files are read as UTF-8, a leading <code>---</code> front-matter block is ignored, and up to 2000 files can be imported at once.</li>
-          </ul>
-        </section>
-
-        <section class="card" id="widgets">
-          <h2>Widgets and Control Center</h2>
-          <ul class="checklist">
-            <li><strong>Home Screen</strong> — a small or medium widget listing the four ideas you added most recently.</li>
-            <li><strong>Lock Screen</strong> — an inline or rectangular widget showing the idea you pinned; when nothing is pinned it shows how many ideas are active.</li>
-            <li>Tapping any row in the Home Screen widget opens that note. The pencil button at the top right opens a blank idea; the Lock Screen widget opens the pinned note.</li>
-            <li><strong>Control Center</strong> — add the <code>New Idea</code> control to open a blank idea without finding the app first.</li>
-            <li>The widgets read the library and never write to it. They reload after a note is saved and at least every fifteen minutes, so a new note does not wait for the next scheduled refresh.</li>
           </ul>
         </section>
 
@@ -588,7 +577,7 @@
           </details>
           <details>
             <summary>Why can I not find a note?</summary>
-            <p>Check that you are in the right space (Notes &amp; Ideas or Project) and not in Trash, and that the search term and selected tag filter match the note title, body, or tag content. Searching in Project covers all folders, so also try clearing the search field and selected tags.</p>
+            <p>Check the space, that the note is not in Trash, and that the search term and selected tag filter match the note title, body, or tag content. Use <code>All Spaces</code> if the note may be in the other space, clear the search field and selected tags, and in Project remember that a search covers all folders unless you choose <code>This Folder</code>.</p>
           </details>
           <details>
             <summary>Why does some Markdown not look the way I expected in Preview?</summary>
